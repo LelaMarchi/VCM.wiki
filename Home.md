@@ -20,9 +20,9 @@ TELA 3 TELA INICIAL.
 TELA 4 CHAT 
 TELA 5 BOTÃO DE PÂNICO PARA A DENUNCIA DAS AGRESSÕES E A MANDA DA LOCALIZAÇÃO PARA DELEGACIA.
 
-**## Equipe**
-**## Raffaela Elena Marchi**
-**## Bárbara Gomes da Silva**
+## Equipe
+## Raffaela Elena Marchi
+## Bárbara Gomes da Silva
 ## Orientador: Ana Paula 
 ## Co-Orientador: Iara Russo
 
