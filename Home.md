@@ -1,4 +1,4 @@
-# # # # # # # # # # # # # # # # **Projeto VCM**
+# **Projeto VCM**
 ***
 ## Descrição do Projeto e importância
 O que mais preocupa na sociedade em que vivemos é a violência contra a mulher, o desrespeito. Todos os dia mulheres são desrespeitadas dentro de casa pelo seu marido, no seu emprego pelo seu chefe, na rua por alguém que nem a conhece. São 179 relatos por dia, são 13 homicídios por dia. São números que não podem ser ignorados, pois traz inúmeros problemas para a mulher. E esses assuntos ainda tratados com indiferença, o senso comum faz com que as pessoas não vejam o real significado por trás de todos esses relatos.  O aplicativo VCM é uma forma de conscientizar a sociedade de que essa realidade precisa e pode mudar.  
